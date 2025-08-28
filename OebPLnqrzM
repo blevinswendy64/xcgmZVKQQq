@@ -1,0 +1,15 @@
+```python
+import random
+
+def generate_random_sequence(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+sequence = generate_random_sequence(15)
+print(sequence)
+
+sequence.sort()
+print(sequence)
+
+average = sum(sequence) / len(sequence)
+print(average)
+```
